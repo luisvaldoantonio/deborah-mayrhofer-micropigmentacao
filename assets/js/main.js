@@ -88,7 +88,7 @@
     if (!camada || !hero) return;
     let ativo = false, t = 0, x = 0, y = 0, alvoX = 0, alvoY = 0, raio = 1, alvoRaio = 1, visivel = true;
     // [centro x, centro y, amplitude x, amplitude y] em fração da área da foto
-    const base = () => { const w = innerWidth; return w <= 767 ? [0.5, 0.8, 0.26, 0.06] : w <= 1024 ? [0.5, 0.78, 0.24, 0.07] : [0.55, 0.5, 0.22, 0.14]; };
+    const base = () => { const w = innerWidth; return w <= 767 ? [0.5, 0.86, 0.26, 0.04] : w <= 1024 ? [0.5, 0.78, 0.24, 0.07] : [0.55, 0.5, 0.22, 0.14]; };
     hero.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const r = camada.getBoundingClientRect(); ativo = true; alvoX = e.clientX - r.left; alvoY = e.clientY - r.top; }, { passive: true });
     hero.addEventListener('pointerleave', () => { ativo = false; alvoRaio = 1; });
     hero.addEventListener('pointerdown', () => { alvoRaio = 1.6; });
